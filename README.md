@@ -36,11 +36,5 @@ Here are some fancy stats:
 #### Recreational Programming
 
 - [asmjson](https://github.com/MKuranowski/asmjson) - JSON parser written in assembly (x86-64 nasm)
-- [Advent of Code 2019](https://github.com/MKuranowski/AdventOfCode2019) - in Go
-- [Advent of Code 2020](https://github.com/MKuranowski/AdventOfCode2020) - in Clojure & Python
-- [Advent of Code 2021](https://github.com/MKuranowski/AdventOfCode2021) - in Python
-- [Advent of Code 2022](https://github.com/MKuranowski/AdventOfCode2022) - in TypeScript
-- [Advent of Code 2023](https://github.com/MKuranowski/AdventOfCode2023) - in Rust
-- [Advent of Code 2024](https://github.com/MKuranowski/AdventOfCode2024) - in Julia
-- [Advent of Code 2025](https://github.com/MKuranowski/AdventOfCode2025) - in Zig
+- [Advent of Code](https://github.com/MKuranowski/AdventOfCode)
 - [Project Euler](https://github.com/MKuranowski/ProjectEuler/)
